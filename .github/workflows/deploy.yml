@@ -36,7 +36,7 @@ jobs:
         run: npm run build
 
       - name: Deploy ke Firebase Hosting
-        uses: w9jds/firebase-action@b149fcd86198236adeebd9ba3dcafe5da86eb0cd # v13.29.1
+        uses: w9jds/firebase-action@13470c253db8ececabfa3f5529a04ca3a8886373 # v15.39.0
         with:
           args: deploy --only hosting
         env:
